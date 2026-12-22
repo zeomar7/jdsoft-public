@@ -8,13 +8,13 @@
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
-    font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
     color: #d7e7f5;
     background: #04090f;
     line-height: 1.6;
   }
   .hero {
-    min-height: 78vh;
+    min-height: 62vh;
     background: url('background.jpg') center center / cover no-repeat;
     display: flex;
     align-items: flex-end;
@@ -26,25 +26,50 @@
     position: absolute; left: 0; right: 0; bottom: 0; height: 180px;
     background: linear-gradient(to bottom, rgba(4,9,15,0), #04090f);
   }
-  .wrap { max-width: 860px; margin: 0 auto; padding: 48px 24px 64px; text-align: center; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 48px 24px 64px; text-align: center; }
   .logocard {
     background: #ffffff; border-radius: 18px; display: inline-block;
     padding: 18px 26px; margin-bottom: 30px;
     box-shadow: 0 0 42px rgba(46, 230, 166, 0.25);
   }
   .logocard img { width: min(340px, 78vw); height: auto; display: block; }
-  p { max-width: 640px; margin: 0 auto 20px; }
+  p { max-width: 660px; margin: 0 auto 20px; }
   .intro { font-size: 1.08rem; }
   .card {
     background: rgba(10, 32, 48, 0.82);
     border: 1px solid rgba(46, 230, 166, 0.35);
     border-radius: 14px; padding: 26px 28px;
-    margin: 26px auto; max-width: 640px; text-align: left;
+    margin: 26px auto; max-width: 720px; text-align: left;
   }
-  .card h2 { font-size: 1.05rem; margin-bottom: 10px; color: #7ef0c1; }
+  .card h2 { font-size: 1.15rem; margin-bottom: 12px; color: #7ef0c1; }
   .card ul { margin-left: 20px; }
+  .app-item {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background: rgba(4, 15, 25, 0.72);
+    border: 1px solid rgba(94, 200, 242, 0.24);
+    border-radius: 12px;
+    padding: 18px;
+    margin-top: 12px;
+  }
+  .app-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 14px;
+    object-fit: cover;
+    flex-shrink: 0;
+  }
+  .app-body { flex: 1; min-width: 0; }
+  .app-body h3 { font-size: 1.1rem; color: #ffffff; margin-bottom: 4px; }
+  .app-body p { margin: 0 0 10px; font-size: 0.95rem; color: #b7cee3; }
+  .app-links { display: flex; flex-wrap: wrap; gap: 10px 16px; font-size: 0.92rem; }
   footer { margin-top: 44px; font-size: 0.92rem; color: #6f8aa3; }
-  a { color: #5ec8f2; }
+  a { color: #5ec8f2; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  @media (max-width: 560px) {
+    .app-item { flex-direction: column; align-items: flex-start; }
+  }
 </style>
 </head>
 <body>
@@ -56,6 +81,23 @@
     <p class="intro">JD Soft is an independent software studio based in Chambly, Québec, Canada.
        We design and build practical, easy-to-use software and app integrations
        that solve everyday problems for everyday people.</p>
+
+    <div class="card" id="apps">
+      <h2>Our Apps</h2>
+      <div class="app-item">
+        <img class="app-icon" src="apps/board-game-archive/assets/logo.png" alt="Board Game Archive icon">
+        <div class="app-body">
+          <h3>Board Game Archive</h3>
+          <p>Scan your shelf with AI, track your collection across iPhone and web, and plan game nights with friends.</p>
+          <div class="app-links">
+            <a href="apps/board-game-archive/">Overview</a>
+            <a href="apps/board-game-archive/support/">Support</a>
+            <a href="apps/board-game-archive/privacy/">Privacy Policy</a>
+            <a href="apps/board-game-archive/terms/">Terms of Use</a>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <div class="card">
       <h2>What we do</h2>
